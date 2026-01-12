@@ -97,12 +97,6 @@ fun DefaultPreview() {
 @Preview(showBackground = true)
 @Composable
 fun Default1Preview() {
-
-//    MainScreen1(
-//        "ImmuniMama"
-//    )
-    Introscreen(
-        //name= "ImmuniMama"
-    )
+    Introscreen()
 
 }
